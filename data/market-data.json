@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T21:17:21.975044+00:00",
+  "generated_at": "2026-12-05T02:57:36.176244+00:00",
   "source": "Twelve Data",
   "mode": "paper",
   "quotes": {
@@ -9,14 +9,14 @@
       "exchange": "NYSE",
       "currency": "USD",
       "datetime": "2026-12-04",
-      "open": 734.155,
-      "high": 736.15,
-      "low": 725.69,
-      "close": 728.16,
+      "open": 734.10999,
+      "high": 736.20001,
+      "low": 725.66998,
+      "close": 728.080017,
       "previous_close": 739.17999,
-      "change": -11.019993,
-      "percent_change": -1.49084,
-      "volume": 1464924
+      "change": -11.099976,
+      "percent_change": -1.50166,
+      "volume": 53833000
     },
     "QQQ": {
       "symbol": "QQQ",
@@ -24,14 +24,14 @@
       "exchange": "NASDAQ",
       "currency": "USD",
       "datetime": "2026-12-04",
-      "open": 660.85,
-      "high": 663.82,
-      "low": 652.09,
-      "close": 654.57,
+      "open": 660.78198,
+      "high": 663.90002,
+      "low": 652.060486,
+      "close": 654.40997,
       "previous_close": 672.15997,
-      "change": -17.58997,
-      "percent_change": -2.61693,
-      "volume": 823952
+      "change": -17.75,
+      "percent_change": -2.64074,
+      "volume": 51937276
     },
     "AAPL": {
       "symbol": "AAPL",
@@ -39,46 +39,25 @@
       "exchange": "NASDAQ",
       "currency": "USD",
       "datetime": "2026-12-04",
-      "open": 349.74,
-      "high": 350.89,
-      "low": 344.28,
-      "close": 345.73,
+      "open": 349.76001,
+      "high": 350.92001,
+      "low": 344.26999,
+      "close": 345.87,
       "previous_close": 346.85001,
-      "change": -1.12001,
-      "percent_change": -0.32290791,
-      "volume": 1108571
-    },
-    "MSFT": {
-      "symbol": "MSFT",
-      "name": "Microsoft Corporation Common Stock",
-      "exchange": "NASDAQ",
-      "currency": "USD",
-      "datetime": "2026-12-04",
-      "open": 458.12,
-      "high": 459.12,
-      "low": 446.15,
-      "close": 450.2,
-      "previous_close": 467.10999,
-      "change": -16.90999,
-      "percent_change": -3.62013,
-      "volume": 1093948
-    },
-    "NVDA": {
-      "symbol": "NVDA",
-      "name": "NVIDIA Corporation",
-      "exchange": "NASDAQ",
-      "currency": "USD",
-      "datetime": "2026-12-04",
-      "open": 140.01,
-      "high": 141.18,
-      "low": 136.52,
-      "close": 138.66,
-      "previous_close": 150.57001,
-      "change": -11.91001,
-      "percent_change": -7.90995,
-      "volume": 9380758
+      "change": -0.98001099,
+      "percent_change": -0.28254605,
+      "volume": 34364000
     }
   },
-  "errors": [],
-  "quote_count": 5
+  "errors": [
+    {
+      "symbol": "MSFT",
+      "message": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "symbol": "NVDA",
+      "message": "HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "quote_count": 3
 }
