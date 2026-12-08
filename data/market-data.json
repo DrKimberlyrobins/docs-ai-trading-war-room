@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T02:57:36.176244+00:00",
+  "generated_at": "2026-12-08T02:42:41.148759+00:00",
   "source": "Twelve Data",
   "mode": "paper",
   "quotes": {
@@ -8,56 +8,77 @@
       "name": "State Street SPDR S&P 500 ETF Trust",
       "exchange": "NYSE",
       "currency": "USD",
-      "datetime": "2026-12-04",
-      "open": 734.10999,
-      "high": 736.20001,
-      "low": 725.66998,
-      "close": 728.080017,
-      "previous_close": 739.17999,
-      "change": -11.099976,
-      "percent_change": -1.50166,
-      "volume": 53833000
+      "datetime": "2026-12-07",
+      "open": 724.85999,
+      "high": 725.64001,
+      "low": 718.91998,
+      "close": 721.14001,
+      "previous_close": 728.080017,
+      "change": -6.94,
+      "percent_change": -0.95319227,
+      "volume": 39909100
     },
     "QQQ": {
       "symbol": "QQQ",
       "name": "Invesco QQQ Trust, Series 1",
       "exchange": "NASDAQ",
       "currency": "USD",
-      "datetime": "2026-12-04",
-      "open": 660.78198,
-      "high": 663.90002,
-      "low": 652.060486,
-      "close": 654.40997,
-      "previous_close": 672.15997,
-      "change": -17.75,
-      "percent_change": -2.64074,
-      "volume": 51937276
+      "datetime": "2026-12-07",
+      "open": 646.73999,
+      "high": 648.65997,
+      "low": 641.28003,
+      "close": 644.15997,
+      "previous_close": 654.40997,
+      "change": -10.25,
+      "percent_change": -1.5663,
+      "volume": 39286000
     },
     "AAPL": {
       "symbol": "AAPL",
       "name": "Apple Inc.",
       "exchange": "NASDAQ",
       "currency": "USD",
-      "datetime": "2026-12-04",
-      "open": 349.76001,
-      "high": 350.92001,
-      "low": 344.26999,
-      "close": 345.87,
-      "previous_close": 346.85001,
-      "change": -0.98001099,
-      "percent_change": -0.28254605,
-      "volume": 34364000
+      "datetime": "2026-12-07",
+      "open": 348.84,
+      "high": 352.16,
+      "low": 345.32999,
+      "close": 349.45999,
+      "previous_close": 345.87,
+      "change": 3.59,
+      "percent_change": 1.037961,
+      "volume": 29988900
+    },
+    "MSFT": {
+      "symbol": "MSFT",
+      "name": "Microsoft Corporation Common Stock",
+      "exchange": "NASDAQ",
+      "currency": "USD",
+      "datetime": "2026-12-07",
+      "open": 457.29999,
+      "high": 460.17001,
+      "low": 450.51999,
+      "close": 458.57001,
+      "previous_close": 450.0,
+      "change": 8.57001,
+      "percent_change": 1.90445,
+      "volume": 22016700
+    },
+    "NVDA": {
+      "symbol": "NVDA",
+      "name": "NVIDIA Corporation",
+      "exchange": "NASDAQ",
+      "currency": "USD",
+      "datetime": "2026-12-07",
+      "open": 129.67999,
+      "high": 132.46001,
+      "low": 126.54,
+      "close": 130.87,
+      "previous_close": 138.81,
+      "change": -7.94,
+      "percent_change": -5.72005,
+      "volume": 328936700
     }
   },
-  "errors": [
-    {
-      "symbol": "MSFT",
-      "message": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "symbol": "NVDA",
-      "message": "HTTP Error 429: Too Many Requests"
-    }
-  ],
-  "quote_count": 3
+  "errors": [],
+  "quote_count": 5
 }
