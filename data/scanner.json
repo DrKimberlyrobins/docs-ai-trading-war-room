@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T06:30:05.215077+00:00",
+  "generated_at": "2026-12-12T06:27:19.909779+00:00",
   "source": "Twelve Data",
   "mode": "paper",
   "engine": "Doc's Scanner v2",
@@ -26,21 +26,21 @@
   "results": [
     {
       "symbol": "SPY",
-      "market_date": "2026-12-10",
+      "market_date": "2026-12-11",
       "status": "PASS",
       "market_score": 1,
       "max_market_score": 5,
       "price": {
-        "current": 703.5,
-        "previous_close": 724.75,
-        "daily_change_percent": -2.93
+        "current": 705.29,
+        "previous_close": 703.5,
+        "daily_change_percent": 0.25
       },
       "trend": {
         "passed": false,
-        "sma5": 720.366,
-        "sma10": 728.016,
-        "sma20": 727.8845,
-        "sma50": 750.093,
+        "sma5": 715.808,
+        "sma10": 725.713,
+        "sma20": 725.293,
+        "sma50": 748.919,
         "price_above_sma5": false,
         "price_above_sma10": false,
         "price_above_sma20": false,
@@ -48,18 +48,18 @@
       },
       "momentum": {
         "passed": false,
-        "rsi14": 45.24,
-        "five_day_percent": -4.83,
-        "ten_day_percent": -1.84
+        "rsi14": 57.33,
+        "five_day_percent": -3.13,
+        "ten_day_percent": -3.16
       },
       "volume": {
         "passed": true,
-        "current": 69569000,
-        "average20": 57505835,
-        "relative_volume": 1.21
+        "current": 61104900,
+        "average20": 59040360,
+        "relative_volume": 1.03
       },
       "volatility": {
-        "atr14": 14.84
+        "atr14": 13.2757
       },
       "market_checks": {
         "trend": false,
@@ -68,76 +68,15 @@
       },
       "paper_setup": {
         "available": true,
-        "entry": 703.5,
-        "stop": 688.66,
-        "target": 733.18,
-        "risk_per_share": 14.84,
-        "reward_per_share": 29.68,
+        "entry": 705.29,
+        "stop": 692.0143,
+        "target": 731.8414,
+        "risk_per_share": 13.2757,
+        "reward_per_share": 26.5514,
         "reward_risk_ratio": 2.0,
         "reward_risk_pass": true,
         "max_paper_dollars": 20.0,
-        "max_fractional_shares": 0.028429
-      },
-      "reasons": [
-        "Trend did not fully pass.",
-        "Momentum did not pass because 5-day momentum is not positive.",
-        "Volume passed: latest reported volume is at or above the prior 20-session average.",
-        "A standardized ATR paper-trade plan is available. The trade plan does not add points to the market quality score."
-      ]
-    },
-    {
-      "symbol": "QQQ",
-      "market_date": "2026-12-10",
-      "status": "PASS",
-      "market_score": 1,
-      "max_market_score": 5,
-      "price": {
-        "current": 632.6,
-        "previous_close": 653.69,
-        "daily_change_percent": -3.23
-      },
-      "trend": {
-        "passed": false,
-        "sma5": 646.918,
-        "sma10": 655.216,
-        "sma20": 653.749,
-        "sma50": 690.726,
-        "price_above_sma5": false,
-        "price_above_sma10": false,
-        "price_above_sma20": false,
-        "sma5_above_sma20": false
-      },
-      "momentum": {
-        "passed": false,
-        "rsi14": 46.9,
-        "five_day_percent": -5.89,
-        "ten_day_percent": -0.21
-      },
-      "volume": {
-        "passed": true,
-        "current": 57969800,
-        "average20": 54192815,
-        "relative_volume": 1.07
-      },
-      "volatility": {
-        "atr14": 20.03
-      },
-      "market_checks": {
-        "trend": false,
-        "momentum": false,
-        "volume": true
-      },
-      "paper_setup": {
-        "available": true,
-        "entry": 632.6,
-        "stop": 612.57,
-        "target": 672.66,
-        "risk_per_share": 20.03,
-        "reward_per_share": 40.06,
-        "reward_risk_ratio": 2.0,
-        "reward_risk_pass": true,
-        "max_paper_dollars": 20.0,
-        "max_fractional_shares": 0.031616
+        "max_fractional_shares": 0.028357
       },
       "reasons": [
         "Trend did not fully pass.",
@@ -148,21 +87,21 @@
     },
     {
       "symbol": "AAPL",
-      "market_date": "2026-12-10",
+      "market_date": "2026-12-11",
       "status": "PASS",
       "market_score": 0,
       "max_market_score": 5,
       "price": {
-        "current": 341.43,
-        "previous_close": 352.27,
-        "daily_change_percent": -3.08
+        "current": 338.65,
+        "previous_close": 341.43,
+        "daily_change_percent": -0.81
       },
       "trend": {
         "passed": false,
-        "sma5": 348.616,
-        "sma10": 350.461,
-        "sma20": 351.17,
-        "sma50": 345.8036,
+        "sma5": 347.172,
+        "sma10": 348.472,
+        "sma20": 350.3585,
+        "sma50": 345.9702,
         "price_above_sma5": false,
         "price_above_sma10": false,
         "price_above_sma20": false,
@@ -170,18 +109,18 @@
       },
       "momentum": {
         "passed": false,
-        "rsi14": 43.07,
-        "five_day_percent": -1.56,
-        "ten_day_percent": -3.98
+        "rsi14": 46.26,
+        "five_day_percent": -2.09,
+        "ten_day_percent": -5.55
       },
       "volume": {
         "passed": false,
-        "current": 40205300,
-        "average20": 41296660,
-        "relative_volume": 0.97
+        "current": 41301200,
+        "average20": 41588295,
+        "relative_volume": 0.99
       },
       "volatility": {
-        "atr14": 7.7264
+        "atr14": 7.0421
       },
       "market_checks": {
         "trend": false,
@@ -190,15 +129,76 @@
       },
       "paper_setup": {
         "available": true,
-        "entry": 341.43,
-        "stop": 333.7036,
-        "target": 356.8829,
-        "risk_per_share": 7.7264,
-        "reward_per_share": 15.4529,
+        "entry": 338.65,
+        "stop": 331.6078,
+        "target": 352.7343,
+        "risk_per_share": 7.0421,
+        "reward_per_share": 14.0843,
         "reward_risk_ratio": 2.0,
         "reward_risk_pass": true,
         "max_paper_dollars": 20.0,
-        "max_fractional_shares": 0.058577
+        "max_fractional_shares": 0.059058
+      },
+      "reasons": [
+        "Trend did not fully pass.",
+        "Momentum did not pass because 5-day momentum is not positive.",
+        "Volume is below the prior 20-session average.",
+        "A standardized ATR paper-trade plan is available. The trade plan does not add points to the market quality score."
+      ]
+    },
+    {
+      "symbol": "QQQ",
+      "market_date": "2026-12-11",
+      "status": "PASS",
+      "market_score": 0,
+      "max_market_score": 5,
+      "price": {
+        "current": 640.57,
+        "previous_close": 632.6,
+        "daily_change_percent": 1.26
+      },
+      "trend": {
+        "passed": false,
+        "sma5": 644.15,
+        "sma10": 654.174,
+        "sma20": 651.369,
+        "sma50": 688.6968,
+        "price_above_sma5": false,
+        "price_above_sma10": false,
+        "price_above_sma20": false,
+        "sma5_above_sma20": false
+      },
+      "momentum": {
+        "passed": false,
+        "rsi14": 59.34,
+        "five_day_percent": -2.11,
+        "ten_day_percent": -1.6
+      },
+      "volume": {
+        "passed": false,
+        "current": 54839500,
+        "average20": 54885895,
+        "relative_volume": 1.0
+      },
+      "volatility": {
+        "atr14": 18.2293
+      },
+      "market_checks": {
+        "trend": false,
+        "momentum": false,
+        "volume": false
+      },
+      "paper_setup": {
+        "available": true,
+        "entry": 640.57,
+        "stop": 622.3407,
+        "target": 677.0286,
+        "risk_per_share": 18.2293,
+        "reward_per_share": 36.4586,
+        "reward_risk_ratio": 2.0,
+        "reward_risk_pass": true,
+        "max_paper_dollars": 20.0,
+        "max_fractional_shares": 0.031222
       },
       "reasons": [
         "Trend did not fully pass.",
@@ -209,21 +209,21 @@
     },
     {
       "symbol": "MSFT",
-      "market_date": "2026-12-10",
+      "market_date": "2026-12-11",
       "status": "PASS",
       "market_score": 0,
       "max_market_score": 5,
       "price": {
-        "current": 441.6,
-        "previous_close": 457.89,
-        "daily_change_percent": -3.56
+        "current": 439.91,
+        "previous_close": 441.6,
+        "daily_change_percent": -0.38
       },
       "trend": {
         "passed": false,
-        "sma5": 456.988,
-        "sma10": 468.41,
-        "sma20": 486.244,
-        "sma50": 512.495,
+        "sma5": 454.97,
+        "sma10": 463.116,
+        "sma20": 482.0895,
+        "sma50": 511.0372,
         "price_above_sma5": false,
         "price_above_sma10": false,
         "price_above_sma20": false,
@@ -231,18 +231,18 @@
       },
       "momentum": {
         "passed": false,
-        "rsi14": 29.99,
-        "five_day_percent": -5.46,
-        "ten_day_percent": -9.86
+        "rsi14": 32.79,
+        "five_day_percent": -2.24,
+        "ten_day_percent": -10.74
       },
       "volume": {
         "passed": false,
-        "current": 25791000,
-        "average20": 27291760,
-        "relative_volume": 0.95
+        "current": 26923300,
+        "average20": 27131300,
+        "relative_volume": 0.99
       },
       "volatility": {
-        "atr14": 16.725
+        "atr14": 15.6379
       },
       "market_checks": {
         "trend": false,
@@ -251,15 +251,15 @@
       },
       "paper_setup": {
         "available": true,
-        "entry": 441.6,
-        "stop": 424.875,
-        "target": 475.05,
-        "risk_per_share": 16.725,
-        "reward_per_share": 33.45,
+        "entry": 439.91,
+        "stop": 424.2721,
+        "target": 471.1857,
+        "risk_per_share": 15.6379,
+        "reward_per_share": 31.2757,
         "reward_risk_ratio": 2.0,
         "reward_risk_pass": true,
         "max_paper_dollars": 20.0,
-        "max_fractional_shares": 0.04529
+        "max_fractional_shares": 0.045464
       },
       "reasons": [
         "Trend did not fully pass.",
@@ -270,21 +270,21 @@
     },
     {
       "symbol": "NVDA",
-      "market_date": "2026-12-10",
+      "market_date": "2026-12-11",
       "status": "PASS",
       "market_score": 0,
       "max_market_score": 5,
       "price": {
-        "current": 125.57,
-        "previous_close": 132.82,
-        "daily_change_percent": -5.46
+        "current": 127.53,
+        "previous_close": 125.57,
+        "daily_change_percent": 1.56
       },
       "trend": {
         "passed": false,
-        "sma5": 131.586,
-        "sma10": 141.993,
-        "sma20": 147.6385,
-        "sma50": 186.9036,
+        "sma5": 129.33,
+        "sma10": 139.697,
+        "sma20": 145.7055,
+        "sma50": 184.837,
         "price_above_sma5": false,
         "price_above_sma10": false,
         "price_above_sma20": false,
@@ -292,18 +292,18 @@
       },
       "momentum": {
         "passed": false,
-        "rsi14": 41.5,
-        "five_day_percent": -16.6,
-        "ten_day_percent": -15.89
+        "rsi14": 50.98,
+        "five_day_percent": -8.13,
+        "ten_day_percent": -15.26
       },
       "volume": {
         "passed": false,
-        "current": 265929300,
-        "average20": 369560315,
-        "relative_volume": 0.72
+        "current": 272607300,
+        "average20": 366050910,
+        "relative_volume": 0.74
       },
       "volatility": {
-        "atr14": 12.4607
+        "atr14": 11.2864
       },
       "market_checks": {
         "trend": false,
@@ -312,15 +312,15 @@
       },
       "paper_setup": {
         "available": true,
-        "entry": 125.57,
-        "stop": 113.1093,
-        "target": 150.4914,
-        "risk_per_share": 12.4607,
-        "reward_per_share": 24.9214,
+        "entry": 127.53,
+        "stop": 116.2436,
+        "target": 150.1029,
+        "risk_per_share": 11.2864,
+        "reward_per_share": 22.5729,
         "reward_risk_ratio": 2.0,
         "reward_risk_pass": true,
         "max_paper_dollars": 20.0,
-        "max_fractional_shares": 0.159274
+        "max_fractional_shares": 0.156826
       },
       "reasons": [
         "Trend did not fully pass.",
