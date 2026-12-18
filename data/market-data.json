@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T17:56:29.694395+00:00",
+  "generated_at": "2026-12-18T21:30:41.395585+00:00",
   "source": "Twelve Data",
   "mode": "paper",
   "quotes": {
@@ -12,11 +12,11 @@
       "open": 716.88,
       "high": 728.43,
       "low": 714.71,
-      "close": 725.03,
+      "close": 727.31,
       "previous_close": 719.14001,
-      "change": 5.88999,
-      "percent_change": 0.81903179,
-      "volume": 1043050
+      "change": 8.16999,
+      "percent_change": 1.13608,
+      "volume": 2349757
     },
     "QQQ": {
       "symbol": "QQQ",
@@ -25,13 +25,13 @@
       "currency": "USD",
       "datetime": "2026-12-18",
       "open": 664.855,
-      "high": 676.95,
+      "high": 677.83,
       "low": 663.33,
-      "close": 673.79,
+      "close": 677.83,
       "previous_close": 667.39001,
-      "change": 6.39999,
-      "percent_change": 0.95895731,
-      "volume": 453505
+      "change": 10.43999,
+      "percent_change": 1.5643,
+      "volume": 822346
     },
     "AAPL": {
       "symbol": "AAPL",
@@ -42,11 +42,11 @@
       "open": 331.93,
       "high": 338.62,
       "low": 326.39,
-      "close": 337.2,
+      "close": 338.08,
       "previous_close": 328.73001,
-      "change": 8.46999,
-      "percent_change": 2.57658,
-      "volume": 1113528
+      "change": 9.34999,
+      "percent_change": 2.84428,
+      "volume": 2112585
     },
     "MSFT": {
       "symbol": "MSFT",
@@ -55,13 +55,13 @@
       "currency": "USD",
       "datetime": "2026-12-18",
       "open": 445.05,
-      "high": 451.06,
+      "high": 453.76,
       "low": 441.84,
-      "close": 447.83,
+      "close": 452.44,
       "previous_close": 439.20001,
-      "change": 8.62999,
-      "percent_change": 1.96493,
-      "volume": 646255
+      "change": 13.23999,
+      "percent_change": 3.014569,
+      "volume": 1050497
     },
     "NVDA": {
       "symbol": "NVDA",
@@ -70,13 +70,13 @@
       "currency": "USD",
       "datetime": "2026-12-18",
       "open": 137.64,
-      "high": 139.835,
+      "high": 141.705,
       "low": 134.575,
-      "close": 138.59,
+      "close": 141.32,
       "previous_close": 137.77,
-      "change": 0.81999573,
-      "percent_change": 0.59519177,
-      "volume": 5277632
+      "change": 3.55,
+      "percent_change": 2.57676,
+      "volume": 7651626
     }
   },
   "errors": [],
