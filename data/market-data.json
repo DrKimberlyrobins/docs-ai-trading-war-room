@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:30:41.395585+00:00",
+  "generated_at": "2026-12-19T00:53:14.266726+00:00",
   "source": "Twelve Data",
   "mode": "paper",
   "quotes": {
@@ -9,14 +9,14 @@
       "exchange": "NYSE",
       "currency": "USD",
       "datetime": "2026-12-18",
-      "open": 716.88,
-      "high": 728.43,
-      "low": 714.71,
-      "close": 727.31,
+      "open": 716.96997,
+      "high": 728.45001,
+      "low": 714.70001,
+      "close": 727.39001,
       "previous_close": 719.14001,
-      "change": 8.16999,
-      "percent_change": 1.13608,
-      "volume": 2349757
+      "change": 8.25,
+      "percent_change": 1.1472,
+      "volume": 99914002
     },
     "QQQ": {
       "symbol": "QQQ",
@@ -24,14 +24,14 @@
       "exchange": "NASDAQ",
       "currency": "USD",
       "datetime": "2026-12-18",
-      "open": 664.855,
-      "high": 677.83,
-      "low": 663.33,
-      "close": 677.83,
+      "open": 664.88,
+      "high": 677.90002,
+      "low": 663.33502,
+      "close": 677.90002,
       "previous_close": 667.39001,
-      "change": 10.43999,
-      "percent_change": 1.5643,
-      "volume": 822346
+      "change": 10.51001,
+      "percent_change": 1.57479,
+      "volume": 62632139
     },
     "AAPL": {
       "symbol": "AAPL",
@@ -39,14 +39,14 @@
       "exchange": "NASDAQ",
       "currency": "USD",
       "datetime": "2026-12-18",
-      "open": 331.93,
-      "high": 338.62,
-      "low": 326.39,
-      "close": 338.08,
+      "open": 331.94,
+      "high": 338.60001,
+      "low": 326.32999,
+      "close": 337.76001,
       "previous_close": 328.73001,
-      "change": 9.34999,
-      "percent_change": 2.84428,
-      "volume": 2112585
+      "change": 9.029999,
+      "percent_change": 2.74693,
+      "volume": 145365100
     },
     "MSFT": {
       "symbol": "MSFT",
@@ -54,14 +54,14 @@
       "exchange": "NASDAQ",
       "currency": "USD",
       "datetime": "2026-12-18",
-      "open": 445.05,
-      "high": 453.76,
-      "low": 441.84,
-      "close": 452.44,
+      "open": 445.0,
+      "high": 453.75,
+      "low": 441.78,
+      "close": 452.14999,
       "previous_close": 439.20001,
-      "change": 13.23999,
-      "percent_change": 3.014569,
-      "volume": 1050497
+      "change": 12.94998,
+      "percent_change": 2.94854,
+      "volume": 62141773
     },
     "NVDA": {
       "symbol": "NVDA",
@@ -69,14 +69,14 @@
       "exchange": "NASDAQ",
       "currency": "USD",
       "datetime": "2026-12-18",
-      "open": 137.64,
-      "high": 141.705,
-      "low": 134.575,
-      "close": 141.32,
+      "open": 137.64999,
+      "high": 141.715,
+      "low": 134.57001,
+      "close": 141.22,
       "previous_close": 137.77,
-      "change": 3.55,
-      "percent_change": 2.57676,
-      "volume": 7651626
+      "change": 3.45,
+      "percent_change": 2.50417,
+      "volume": 375444553
     }
   },
   "errors": [],
