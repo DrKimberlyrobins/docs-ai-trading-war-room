@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T19:28:22.053765+00:00",
+  "generated_at": "2026-12-24T23:44:11.193812+00:00",
   "source": "Twelve Data",
   "mode": "paper",
   "engine": "Doc's Scanner v2",
@@ -31,16 +31,16 @@
       "market_score": 4,
       "max_market_score": 5,
       "price": {
-        "current": 466.81,
-        "previous_close": 460.1,
-        "daily_change_percent": 1.46
+        "current": 466.63,
+        "previous_close": 460.21,
+        "daily_change_percent": 1.4
       },
       "trend": {
         "passed": true,
-        "sma5": 459.346,
-        "sma10": 444.86,
-        "sma20": 456.635,
-        "sma50": 495.6562,
+        "sma5": 459.332,
+        "sma10": 444.853,
+        "sma20": 456.6315,
+        "sma50": 495.6548,
         "price_above_sma5": true,
         "price_above_sma10": true,
         "price_above_sma20": true,
@@ -48,18 +48,18 @@
       },
       "momentum": {
         "passed": true,
-        "rsi14": 56.67,
-        "five_day_percent": 6.29,
-        "ten_day_percent": 5.71
+        "rsi14": 56.61,
+        "five_day_percent": 6.25,
+        "ten_day_percent": 5.67
       },
       "volume": {
         "passed": false,
-        "current": 5000403,
-        "average20": 27419023,
-        "relative_volume": 0.18
+        "current": 7264202,
+        "average20": 28076045,
+        "relative_volume": 0.26
       },
       "volatility": {
-        "atr14": 13.4436
+        "atr14": 13.4321
       },
       "market_checks": {
         "trend": true,
@@ -68,15 +68,15 @@
       },
       "paper_setup": {
         "available": true,
-        "entry": 466.81,
-        "stop": 453.3664,
-        "target": 493.6971,
-        "risk_per_share": 13.4436,
-        "reward_per_share": 26.8871,
+        "entry": 466.63,
+        "stop": 453.1979,
+        "target": 493.4943,
+        "risk_per_share": 13.4321,
+        "reward_per_share": 26.8643,
         "reward_risk_ratio": 2.0,
         "reward_risk_pass": true,
         "max_paper_dollars": 20.0,
-        "max_fractional_shares": 0.042844
+        "max_fractional_shares": 0.042861
       },
       "reasons": [
         "Trend passed: price is above the 10-day and 20-day averages and the 5-day average is above the 20-day average.",
@@ -115,8 +115,8 @@
       },
       "volume": {
         "passed": false,
-        "current": 115038005,
-        "average20": 275595135,
+        "current": 116821516,
+        "average20": 275696365,
         "relative_volume": 0.42
       },
       "volatility": {
@@ -153,16 +153,16 @@
       "market_score": 4,
       "max_market_score": 5,
       "price": {
-        "current": 740.08,
-        "previous_close": 734.46,
-        "daily_change_percent": 0.77
+        "current": 740.23,
+        "previous_close": 734.44,
+        "daily_change_percent": 0.79
       },
       "trend": {
         "passed": true,
-        "sma5": 732.422,
-        "sma10": 716.869,
-        "sma20": 722.4425,
-        "sma50": 738.6072,
+        "sma5": 732.448,
+        "sma10": 716.882,
+        "sma20": 722.449,
+        "sma50": 738.6098,
         "price_above_sma5": true,
         "price_above_sma10": true,
         "price_above_sma20": true,
@@ -170,18 +170,18 @@
       },
       "momentum": {
         "passed": true,
-        "rsi14": 55.59,
-        "five_day_percent": 2.91,
-        "ten_day_percent": 5.2
+        "rsi14": 55.65,
+        "five_day_percent": 2.93,
+        "ten_day_percent": 5.22
       },
       "volume": {
         "passed": false,
-        "current": 17985541,
-        "average20": 57176117,
-        "relative_volume": 0.31
+        "current": 27997541,
+        "average20": 54488885,
+        "relative_volume": 0.51
       },
       "volatility": {
-        "atr14": 11.68
+        "atr14": 11.6814
       },
       "market_checks": {
         "trend": true,
@@ -190,15 +190,15 @@
       },
       "paper_setup": {
         "available": true,
-        "entry": 740.08,
-        "stop": 728.4,
-        "target": 763.44,
-        "risk_per_share": 11.68,
-        "reward_per_share": 23.36,
+        "entry": 740.23,
+        "stop": 728.5485,
+        "target": 763.5928,
+        "risk_per_share": 11.6814,
+        "reward_per_share": 23.3629,
         "reward_risk_ratio": 2.0,
         "reward_risk_pass": true,
         "max_paper_dollars": 20.0,
-        "max_fractional_shares": 0.027024
+        "max_fractional_shares": 0.027019
       },
       "reasons": [
         "Trend passed: price is above the 10-day and 20-day averages and the 5-day average is above the 20-day average.",
@@ -237,9 +237,9 @@
       },
       "volume": {
         "passed": false,
-        "current": 18104718,
-        "average20": 47393800,
-        "relative_volume": 0.38
+        "current": 18437086,
+        "average20": 47409785,
+        "relative_volume": 0.39
       },
       "volatility": {
         "atr14": 14.6911
@@ -298,9 +298,9 @@
       },
       "volume": {
         "passed": false,
-        "current": 12884293,
-        "average20": 45233215,
-        "relative_volume": 0.28
+        "current": 12929927,
+        "average20": 45236015,
+        "relative_volume": 0.29
       },
       "volatility": {
         "atr14": 6.4386
