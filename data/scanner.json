@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T23:44:11.193812+00:00",
+  "generated_at": "2026-12-25T19:15:09.395382+00:00",
   "source": "Twelve Data",
   "mode": "paper",
   "engine": "Doc's Scanner v2",
@@ -54,12 +54,12 @@
       },
       "volume": {
         "passed": false,
-        "current": 7264202,
+        "current": 7264200,
         "average20": 28076045,
         "relative_volume": 0.26
       },
       "volatility": {
-        "atr14": 13.4321
+        "atr14": 13.4386
       },
       "market_checks": {
         "trend": true,
@@ -69,10 +69,10 @@
       "paper_setup": {
         "available": true,
         "entry": 466.63,
-        "stop": 453.1979,
-        "target": 493.4943,
-        "risk_per_share": 13.4321,
-        "reward_per_share": 26.8643,
+        "stop": 453.1914,
+        "target": 493.5071,
+        "risk_per_share": 13.4386,
+        "reward_per_share": 26.8771,
         "reward_risk_ratio": 2.0,
         "reward_risk_pass": true,
         "max_paper_dollars": 20.0,
@@ -115,12 +115,12 @@
       },
       "volume": {
         "passed": false,
-        "current": 116821516,
+        "current": 116821500,
         "average20": 275696365,
         "relative_volume": 0.42
       },
       "volatility": {
-        "atr14": 7.056
+        "atr14": 7.0564
       },
       "market_checks": {
         "trend": true,
@@ -130,10 +130,10 @@
       "paper_setup": {
         "available": true,
         "entry": 141.83,
-        "stop": 134.774,
-        "target": 155.9419,
-        "risk_per_share": 7.056,
-        "reward_per_share": 14.1119,
+        "stop": 134.7736,
+        "target": 155.9429,
+        "risk_per_share": 7.0564,
+        "reward_per_share": 14.1129,
         "reward_risk_ratio": 2.0,
         "reward_risk_pass": true,
         "max_paper_dollars": 20.0,
@@ -176,7 +176,7 @@
       },
       "volume": {
         "passed": false,
-        "current": 27997541,
+        "current": 27997500,
         "average20": 54488885,
         "relative_volume": 0.51
       },
@@ -237,12 +237,12 @@
       },
       "volume": {
         "passed": false,
-        "current": 18437086,
+        "current": 18437100,
         "average20": 47409785,
         "relative_volume": 0.39
       },
       "volatility": {
-        "atr14": 14.6911
+        "atr14": 14.6921
       },
       "market_checks": {
         "trend": true,
@@ -252,10 +252,10 @@
       "paper_setup": {
         "available": true,
         "entry": 680.84,
-        "stop": 666.149,
-        "target": 710.2221,
-        "risk_per_share": 14.6911,
-        "reward_per_share": 29.3821,
+        "stop": 666.1479,
+        "target": 710.2243,
+        "risk_per_share": 14.6921,
+        "reward_per_share": 29.3843,
         "reward_risk_ratio": 2.0,
         "reward_risk_pass": true,
         "max_paper_dollars": 20.0,
@@ -298,7 +298,7 @@
       },
       "volume": {
         "passed": false,
-        "current": 12929927,
+        "current": 12929900,
         "average20": 45236015,
         "relative_volume": 0.29
       },
