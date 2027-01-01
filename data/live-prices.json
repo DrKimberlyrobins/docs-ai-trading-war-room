@@ -1,71 +1,56 @@
 {
-  "generated_at": "2026-12-31T20:24:14.462621+00:00",
+  "generated_at": "2027-01-01T01:29:55.098901+00:00",
   "source": "Twelve Data",
   "mode": "paper",
   "engine": "Doc's Live Price Engine v1",
   "update_target_minutes": 5,
-  "quote_count": 5,
+  "quote_count": 3,
   "quotes": [
     {
       "symbol": "SPY",
-      "price": 723.64,
+      "price": 723.09,
       "previous_close": 729.61,
-      "open": 728.285,
+      "open": 728.3,
       "high": 729.16,
-      "low": 718.72,
-      "change": -5.97,
-      "percent_change": -0.8182,
-      "volume": 907539,
+      "low": 718.71,
+      "change": -6.52,
+      "percent_change": -0.8936,
+      "volume": 120210050,
       "market_date": "2026-12-31"
     },
     {
       "symbol": "QQQ",
-      "price": 663.0,
+      "price": 662.47,
       "previous_close": 669.63,
-      "open": 668.3,
-      "high": 669.31,
-      "low": 657.0,
-      "change": -6.63,
-      "percent_change": -0.9901,
-      "volume": 315724,
+      "open": 668.35,
+      "high": 669.5299,
+      "low": 656.97,
+      "change": -7.16,
+      "percent_change": -1.0693,
+      "volume": 113418517,
       "market_date": "2026-12-31"
     },
     {
       "symbol": "AAPL",
-      "price": 337.42,
+      "price": 336.84,
       "previous_close": 339.98,
-      "open": 340.17,
-      "high": 340.19,
+      "open": 339.94,
+      "high": 340.2159,
       "low": 335.1,
-      "change": -2.56,
-      "percent_change": -0.753,
-      "volume": 583691,
-      "market_date": "2026-12-31"
-    },
-    {
-      "symbol": "MSFT",
-      "price": 457.12,
-      "previous_close": 462.17,
-      "open": 461.4,
-      "high": 462.465,
-      "low": 453.0,
-      "change": -5.05,
-      "percent_change": -1.0927,
-      "volume": 242670,
-      "market_date": "2026-12-31"
-    },
-    {
-      "symbol": "NVDA",
-      "price": 135.165,
-      "previous_close": 136.67,
-      "open": 135.45,
-      "high": 136.63,
-      "low": 133.915,
-      "change": -1.505,
-      "percent_change": -1.1012,
-      "volume": 2484527,
+      "change": -3.14,
+      "percent_change": -0.9236,
+      "volume": 32118122,
       "market_date": "2026-12-31"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "symbol": "MSFT",
+      "message": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "symbol": "NVDA",
+      "message": "HTTP Error 429: Too Many Requests"
+    }
+  ]
 }
